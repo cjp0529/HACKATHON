@@ -1,0 +1,15 @@
+{
+  "name": "ai-pomodoro-planner",
+  "version": "1.0.0",
+  "description": "Smart Pomodoro Planner PWA with AI",
+  "main": "api/generate-planner.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "node-fetch": "^2.6.1"
+  },
+  "devDependencies": {
+    "dotenv": "^10.0.0"
+  }
+}
